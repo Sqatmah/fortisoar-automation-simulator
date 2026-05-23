@@ -1,0 +1,13 @@
+{
+    "connector_name": "url_saftey_scanner",
+    "config": {
+        "security_level": "high"
+    },
+    "operations":{
+        "scan_url_action":{
+            "params":{
+                "url_to_check": "https://www.google.com"
+            }
+        }
+    }
+}
